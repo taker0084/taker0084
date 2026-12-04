@@ -10,7 +10,7 @@ Also available as a free agent skill on [Agensi](https://agensi.io/skills/review
 
 ## Tech
 
-TypeScript · Go · Python · Bun · React
+[![TypeScript, Go, Python, Bun, React](https://skillicons.dev/icons?i=ts,go,py,bun,react)](https://skillicons.dev)
 
 ## Links
 
