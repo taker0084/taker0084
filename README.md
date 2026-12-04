@@ -27,6 +27,15 @@ Also available as a free agent skill on [Agensi](https://agensi.io/skills/review
 ## GitHub stats
 
 <p>
+  <img src="./profile-summary-card-output/onedark/0-profile-details.svg" alt="Profile details" width="100%" />
+</p>
+<p>
+  <img src="./profile-summary-card-output/onedark/1-repos-per-language.svg" alt="Repos per language" width="32%" />
+  <img src="./profile-summary-card-output/onedark/2-most-commit-language.svg" alt="Most commit language" width="32%" />
+  <img src="./profile-summary-card-output/onedark/4-productive-time.svg" alt="Productive time" width="32%" />
+</p>
+
+<p>
   <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
   <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
 </p>
