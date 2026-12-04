@@ -1,11 +1,17 @@
-- 👋 Hi, I’m @taker0084
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
+# Hi, I'm Takeru 👋
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=taker0084)](https://github.com/anuraghazra/github-readme-stats)  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=taker0084&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-[![trophy](https://github-profile-trophy.vercel.app/?username=taker0084&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-<!---
-taker0084/taker0084 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Junior software engineer. I build tools for working with AI coding agents.
+
+## Now
+
+**[review-tools](https://github.com/taker0084/review-tools)** — review the changes Claude Code wrote, function by function, next to what Claude was trying to do at the time. Ask about any line in the session that wrote it.
+
+Also available as a free agent skill on [Agensi](https://agensi.io/skills/review-claude-code-changes-function-by-function).
+
+## Tech
+
+TypeScript · Go · Python · Bun · React
+
+## Links
+
+- Agensi: [agensi.io/creators/takeru-seki](https://agensi.io/creators/takeru-seki)
