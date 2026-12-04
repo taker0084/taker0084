@@ -16,13 +16,13 @@ Also available as a free agent skill on [Agensi](https://agensi.io/skills/review
 [![TypeScript, JavaScript, Go, Python, C#, Ruby](https://skillicons.dev/icons?i=ts,js,go,py,cs,ruby)](https://skillicons.dev)
 
 **Frontend**  
-[![React, Next.js, Vue, Nuxt, Tailwind CSS, Vite](https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,tailwind,vite)](https://skillicons.dev)
+[![HTML, CSS, React, Next.js, Vue, Nuxt, Tailwind CSS, Vite](https://skillicons.dev/icons?i=html,css,react,nextjs,vue,nuxtjs,tailwind,vite)](https://skillicons.dev)
 
 **Backend & data**  
 [![Bun, Rails, Flask, Prisma, PostgreSQL, MySQL](https://skillicons.dev/icons?i=bun,rails,flask,prisma,postgres,mysql)](https://skillicons.dev)
 
 **Infra & tools**  
-[![AWS, Linux, Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=aws,linux,docker,git,githubactions)](https://skillicons.dev)
+[![AWS, Linux, Docker, Prometheus, Grafana, Git, GitHub Actions](https://skillicons.dev/icons?i=aws,linux,docker,prometheus,grafana,git,githubactions)](https://skillicons.dev)
 
 ## GitHub stats
 
