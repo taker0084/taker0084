@@ -21,8 +21,8 @@ Also available as a free agent skill on [Agensi](https://agensi.io/skills/review
 **Backend & data**  
 [![Bun, Rails, Flask, Prisma, PostgreSQL, MySQL](https://skillicons.dev/icons?i=bun,rails,flask,prisma,postgres,mysql)](https://skillicons.dev)
 
-**Tools**  
-[![Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=docker,git,githubactions)](https://skillicons.dev)
+**Infra & tools**  
+[![AWS, Linux, Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=aws,linux,docker,git,githubactions)](https://skillicons.dev)
 
 ## GitHub stats
 
