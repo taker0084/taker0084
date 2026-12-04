@@ -12,7 +12,17 @@ Also available as a free agent skill on [Agensi](https://agensi.io/skills/review
 
 ## Tech
 
-[![TypeScript, Go, Python, Bun, React](https://skillicons.dev/icons?i=ts,go,py,bun,react)](https://skillicons.dev)
+**Languages**  
+[![TypeScript, JavaScript, Go, Python, C#, Ruby](https://skillicons.dev/icons?i=ts,js,go,py,cs,ruby)](https://skillicons.dev)
+
+**Frontend**  
+[![React, Next.js, Vue, Nuxt, Tailwind CSS, Vite](https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,tailwind,vite)](https://skillicons.dev)
+
+**Backend & data**  
+[![Bun, Rails, Flask, Prisma, PostgreSQL, MySQL](https://skillicons.dev/icons?i=bun,rails,flask,prisma,postgres,mysql)](https://skillicons.dev)
+
+**Tools**  
+[![Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=docker,git,githubactions)](https://skillicons.dev)
 
 ## GitHub stats
 
